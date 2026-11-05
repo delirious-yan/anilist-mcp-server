@@ -1,11 +1,53 @@
 {
   "entries": [
     {
-      "mediaId": 195600,
-      "expectedTitle": "Yomi no Tsugai",
-      "expectedEpisodes": 24,
+      "mediaId": 125206,
+      "expectedTitle": "Tsuki ga Michibiku Isekai Douchuu",
+      "expectedEpisodes": 12,
       "status": "COMPLETED",
-      "progress": 24
+      "progress": 12
+    },
+    {
+      "mediaId": 139518,
+      "expectedTitle": "Tsuki ga Michibiku Isekai Douchuu 2nd Season",
+      "expectedEpisodes": 25,
+      "status": "COMPLETED",
+      "progress": 25
+    },
+    {
+      "mediaId": 108465,
+      "expectedTitle": "Mushoku Tensei: Isekai Ittara Honki Dasu",
+      "expectedEpisodes": 11,
+      "status": "COMPLETED",
+      "progress": 11
+    },
+    {
+      "mediaId": 127720,
+      "expectedTitle": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2",
+      "expectedEpisodes": 12,
+      "status": "COMPLETED",
+      "progress": 12
+    },
+    {
+      "mediaId": 146065,
+      "expectedTitle": "Mushoku Tensei II: Isekai Ittara Honki Dasu",
+      "expectedEpisodes": 13,
+      "status": "COMPLETED",
+      "progress": 13
+    },
+    {
+      "mediaId": 166873,
+      "expectedTitle": "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2",
+      "expectedEpisodes": 12,
+      "status": "COMPLETED",
+      "progress": 12
+    },
+    {
+      "mediaId": 178789,
+      "expectedTitle": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+      "expectedEpisodes": 14,
+      "status": "COMPLETED",
+      "progress": 14
     }
   ]
 }
