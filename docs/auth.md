@@ -43,18 +43,13 @@ below to actually complete a login (tier 3).
 
 ## 3. Run `login_anilist`
 
-Ask your assistant to run the **`login_anilist`** tool (or just "log in to
-AniList"). It returns an authorization URL. Open it, log in, click **Approve**.
-
-**a. Local (server and browser on the same machine — Claude Desktop, local
-Claude Code):** login completes automatically — the server catches the redirect
-on `http://localhost:8082/callback`. Then call `get_authorized_user` to confirm.
-
-**b. Remote/headless (server over SSH, in a container, or on another host):**
-`localhost:8082` on the server isn't reachable from your browser, so after
-clicking Approve you'll land on a page that fails to load. **Copy the full URL
-from your browser's address bar** (it contains `?code=...`) and pass it to the
-**`submit_anilist_redirect`** tool. That completes the login.
+1. Ask your assistant to run **`login_anilist`** (or say "log in to AniList").
+2. Open the authorization URL that the tool returns.
+3. Sign in and click **Approve**.
+4. Complete the step for your setup:
+   - **Local (server and browser on the same machine — Claude Desktop, local Claude Code):** login completes automatically. The server receives the redirect at `http://localhost:8082/callback`.
+   - **Remote/headless (server over SSH, in a container, or on another host):** if the browser cannot reach the redirect URL, this is expected. **Copy the full URL from your browser's address bar** (it contains `?code=...`). Pass the URL to **`submit_anilist_redirect`** to complete login.
+5. Call `get_authorized_user` to confirm login.
 
 The token is stored at `~/.config/anilist-mcp-server/tokens.json`
 (`%APPDATA%\anilist-mcp-server\tokens.json` on Windows; override with
