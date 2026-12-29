@@ -177,19 +177,15 @@ tools, authorize your account once. It takes about two minutes.
 
 Restart the server/client so it picks up the values.
 
-**Step 3: Log in (one click).**
+**Step 3: Log in.**
 
-In your assistant, run the **`login_anilist`** tool (or just say _"log in to
-AniList"_). It replies with a link. Open the link, sign in to AniList, and
-click **Approve**.
-
-- **Running locally** (Claude Desktop, or Claude Code on your own machine):
-  login finishes **automatically** as soon as you click Approve. Confirm with
-  _"show my AniList profile"_ (`get_authorized_user`).
-- **Running on a remote/SSH/headless host:** after clicking Approve your
-  browser lands on a page that won't load; that's expected. **Copy the full
-  address from the browser's address bar** (it contains `?code=…`) and give it
-  to the **`submit_anilist_redirect`** tool to finish.
+1. In your assistant, run **`login_anilist`** (or say _"log in to AniList"_).
+2. Open the authorization link that the tool returns.
+3. Sign in to AniList and click **Approve**.
+4. Complete the step for your setup:
+   - **Local server and browser on the same machine** (for example, Claude Desktop or local Claude Code): login completes automatically.
+   - **Remote/SSH/headless server:** if the browser cannot load the redirect page, this is expected. **Copy the full URL from the browser's address bar** (it contains `?code=…`). Pass the URL to **`submit_anilist_redirect`** to complete login.
+5. To confirm login, ask _"show my AniList profile"_ (`get_authorized_user`).
 
 That's it. The token is saved locally (`~/.config/anilist-mcp-server/tokens.json`,
 `0600`). AniList access tokens don't expire for about a year and there's no
