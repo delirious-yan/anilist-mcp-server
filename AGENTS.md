@@ -254,3 +254,7 @@ carcass (`src/lib/` + build tooling, tests infra, CI) and a thin domain layer
 bootstrapped from the **`mcp-server-template`** repository. Extract `lib/`
 into a shared npm package only once cross-server duplication actually hurts
 (YAGNI) — not before.
+
+## Clear technical writing (STE-inspired)
+
+For new or materially revised READMEs, setup instructions, SOPs, technical specifications, test cases, troubleshooting, interface help and handoffs, apply the practical clarity principles of [ASD-STE100 Issue 9](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf): use consistent defined terms; short complete sentences; explicit actors; conditions before actions; one instruction per step; and specific, verifiable outcomes. Preserve exact technical terminology, facts, requirements, exceptions and source references. Separate observed facts from assumptions. Do not change code behavior, policy, or scoring merely to simplify wording. Use the style as an aid to comprehension, not a vocabulary cage, and do not claim formal STE compliance. Leave historical records intact.
